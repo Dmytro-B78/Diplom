@@ -9,3 +9,6 @@ dist/
 .env
 reports/htmlcov/
 .idea/
+
+# internal notes, not for the public repo
+DIPLOMA_KNOWLEDGE.md
